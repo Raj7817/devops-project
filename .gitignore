@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Secrets - never upload these!
+*.pem
+*.key
+.env
+
+# Editor files
+.vscode/
+.idea/
