@@ -11,7 +11,7 @@ REQUESTS = Counter('app_requests_total', 'Total HTTP requests', ['endpoint'])
 def home():
     REQUESTS.labels(endpoint='/').inc()
     app.logger.info("Home page accessed")
-    return "<h1>Hello from my DevOps Project! 🚀</h1>"
+    return "<h1>Version 2 - Deployed automatically by Jenkins! 🎉</h1>"
 
 @app.route('/health')
 def health():
